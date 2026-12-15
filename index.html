@@ -1,22 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>CV and Resume Guides | Professional CV Tips & PDF Tutorials - CV Tools</title>
+  <title>CV Tools - Free Online CV Maker, Image Studio, QR & PDF Tools</title>
 
-  <meta name="description" content="Explore professional CV writing guides, ATS-friendly resume tips, fresh graduate CV formats, PDF tutorials and practical job application advice.">
+  <meta name="description" content="Explore free online tools including CV Maker, Portfolio Maker, Image Studio, QR Code Generator, Logo Maker, Brand Identity Studio and professional PDF tools.">
 
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://cv-tools-website.pages.dev/blog.html">
   <meta name="theme-color" content="#ffffff">
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="CV and Resume Guides - CV Tools">
-  <meta property="og:description" content="Discover professional CV writing tips, ATS resume guides, graduate CV formats and practical PDF tutorials.">
-  <meta property="og:url" content="https://cv-tools-website.pages.dev/blog.html">
+  <link rel="canonical" href="https://cv-tools-website.pages.dev/">
+  <link rel="icon" type="image/png" href="/cv-tools-logo.png">
+
+  
+<!-- Website favicon -->
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<!-- Social Media Preview -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cv-tools-website.pages.dev/">
+<meta property="og:title" content="CV Tools - Free Online Tools">
+<meta property="og:description" content="Create professional CVs and portfolios, design logos, generate QR codes, edit images and manage PDF documents with free online tools.">
+<meta property="og:image" content="https://cv-tools-website.pages.dev/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter / X Preview -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CV Tools - Free Online Tools">
+<meta name="twitter:description" content="Explore free online CV, portfolio, image, QR code, logo and PDF tools.">
+<meta name="twitter:image" content="https://cv-tools-website.pages.dev/social-preview.png">
+
+  <!-- Google AdSense verification code -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8663161313640657"
+       crossorigin="anonymous"></script>
 
   <style>
     * {
@@ -25,11 +45,15 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: Arial, Helvetica, sans-serif;
       background: #ffffff;
       color: #172033;
-      line-height: 1.7;
+      line-height: 1.6;
     }
 
     a {
@@ -37,236 +61,306 @@
       color: inherit;
     }
 
+    /* Navigation */
     header {
+      width: 100%;
       background: #ffffff;
       border-bottom: 1px solid #e9edf3;
       position: sticky;
       top: 0;
-      z-index: 100;
+      z-index: 1000;
     }
 
     .navbar {
       max-width: 1180px;
       margin: auto;
-      padding: 17px 24px;
+      padding: 18px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 20px;
     }
 
-    .logo {
-      font-size: 23px;
-      font-weight: 800;
-      color: #172033;
-      letter-spacing: -.7px;
+    /* Single Website Image Logo */
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      text-decoration: none;
+      line-height: 0;
     }
 
-    .logo span {
-      color: #3563e9;
+    .brand-logo img {
+      display: block;
+      width: 180px;
+      height: 60px;
+      object-fit: contain;
+      object-position: left center;
+      max-width: 100%;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
-      flex-wrap: wrap;
+      gap: 28px;
     }
 
     .nav-links a {
       font-size: 14px;
       font-weight: 600;
       color: #475269;
+      transition: color 0.2s;
     }
 
-    .nav-links a:hover,
-    .nav-links a.active {
+    .nav-links a:hover {
       color: #3563e9;
     }
 
+    /* Main page width */
     .container {
       width: 100%;
       max-width: 1180px;
       margin: auto;
-      padding: 0 24px;
+      padding-left: 24px;
+      padding-right: 24px;
     }
 
+    /* Hero section */
     .hero {
-      background: #f7f9ff;
       text-align: center;
-      padding: 75px 20px 70px;
+      padding: 95px 20px 85px;
+      background: #f7f9ff;
     }
 
-    .eyebrow {
+    .hero-label {
       display: inline-block;
+      padding: 7px 15px;
       background: #e9efff;
       color: #3563e9;
-      padding: 6px 14px;
       border-radius: 30px;
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 17px;
+      margin-bottom: 22px;
     }
 
-    h1 {
-      font-size: clamp(34px, 5vw, 48px);
-      line-height: 1.2;
-      letter-spacing: -1.3px;
-      margin-bottom: 16px;
+    .hero h1 {
+      max-width: 850px;
+      margin: auto auto 20px;
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+      color: #172033;
     }
 
     .hero p {
-      max-width: 720px;
+      max-width: 700px;
       margin: auto;
       color: #657087;
-      font-size: 17px;
+      font-size: 18px;
+      line-height: 1.8;
     }
 
-    main {
-      padding: 65px 0 85px;
+    .hero-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 27px;
+      background: #3563e9;
+      color: white;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      transition: background 0.2s, transform 0.2s;
     }
 
-    .intro {
-      max-width: 760px;
-      margin: 0 auto 38px;
+    .hero-button:hover {
+      background: #244dc5;
+      transform: translateY(-2px);
+    }
+
+    /* Section headings */
+    .section {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+
+    .section-heading {
       text-align: center;
+      max-width: 700px;
+      margin: 0 auto 45px;
     }
 
-    .intro h2 {
-      font-size: 28px;
-      margin-bottom: 10px;
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.2;
+      margin-bottom: 13px;
+      color: #172033;
     }
 
-    .intro p {
+    .section-heading p {
       color: #68748a;
+      font-size: 16px;
     }
 
-    .category-list {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 38px;
-    }
-
-    .category-list span {
-      background: #f1f4fa;
-      border: 1px solid #e4e9f2;
-      color: #475269;
-      border-radius: 30px;
-      padding: 7px 14px;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .article-grid {
+    /* Tool cards */
+    .tools-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 25px;
+      gap: 24px;
     }
 
-    .article-card {
+    .tool-card {
       border: 1px solid #e5eaf2;
       border-radius: 13px;
-      overflow: hidden;
+      padding: 30px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
-      transition: transform .2s, box-shadow .2s;
+      align-items: flex-start;
+      transition: transform 0.2s, box-shadow 0.2s;
       min-width: 0;
     }
 
-    .article-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(20, 35, 70, .08);
+    .tool-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(20, 35, 70, 0.08);
     }
 
-    .article-visual {
-      height: 190px;
+    .tool-icon {
+      width: 55px;
+      height: 55px;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, #eaf0ff, #f5f8ff);
-      font-size: 64px;
-    }
-
-    .article-content {
-      padding: 23px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .article-category {
-      font-size: 12px;
+      border-radius: 12px;
+      background: #edf2ff;
       color: #3563e9;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .5px;
-      margin-bottom: 10px;
+      font-size: 26px;
+      margin-bottom: 22px;
+      flex-shrink: 0;
     }
 
-    .article-card h2 {
-      font-size: 20px;
-      line-height: 1.4;
-      margin-bottom: 11px;
+    .tool-card h3 {
+      font-size: 21px;
+      margin-bottom: 12px;
+      color: #172033;
     }
 
-    .article-card p {
-      font-size: 14px;
+    .tool-card p {
       color: #68748a;
+      font-size: 15px;
       line-height: 1.8;
-      margin-bottom: 19px;
+      margin-bottom: 24px;
+      flex-grow: 1;
     }
 
-    .article-meta {
-      font-size: 12px;
-      color: #8791a3;
-      margin-bottom: 14px;
-    }
-
-    .read-link {
-      color: #3563e9;
+    .tool-button {
+      display: inline-block;
+      padding: 11px 20px;
+      background: #3563e9;
+      color: white;
+      border-radius: 7px;
       font-size: 14px;
       font-weight: 700;
-      margin-top: auto;
+      transition: background 0.2s;
     }
 
-    .read-link:hover {
-      text-decoration: underline;
+    .tool-button:hover {
+      background: #244dc5;
     }
 
-    .help-section {
+    /* Benefits section */
+    .benefits-section {
       background: #f7f9fc;
-      padding: 55px 24px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 35px;
+    }
+
+    .benefit h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+      color: #172033;
+    }
+
+    .benefit p {
+      color: #68748a;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .benefit-icon {
+      font-size: 25px;
+      margin-bottom: 13px;
+    }
+
+    /* How it works */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 30px;
       text-align: center;
     }
 
-    .help-section h2 {
-      font-size: 27px;
-      margin-bottom: 10px;
+    .step-number {
+      width: 45px;
+      height: 45px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #eaf0ff;
+      color: #3563e9;
+      border-radius: 50%;
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0 auto 17px;
     }
 
-    .help-section p {
+    .step h3 {
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .step p {
       color: #68748a;
-      max-width: 650px;
-      margin: 0 auto 22px;
-    }
-
-    .help-button {
-      display: inline-block;
-      background: #3563e9;
-      color: #ffffff;
-      padding: 12px 22px;
-      border-radius: 7px;
-      font-weight: 700;
       font-size: 14px;
+      line-height: 1.8;
     }
 
+    /* FAQ */
+    .faq-section {
+      background: #f7f9fc;
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .faq-item {
+      padding: 22px 0;
+      border-bottom: 1px solid #e1e6ef;
+    }
+
+    .faq-item h3 {
+      font-size: 17px;
+      margin-bottom: 9px;
+      color: #172033;
+    }
+
+    .faq-item p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #68748a;
+    }
+
+    /* Footer */
     footer {
       background: #172033;
       color: #ffffff;
-      padding: 43px 24px 22px;
+      padding: 45px 24px 25px;
     }
 
     .footer-content {
@@ -274,34 +368,36 @@
       margin: auto;
       display: flex;
       justify-content: space-between;
+      align-items: flex-start;
       gap: 35px;
       flex-wrap: wrap;
     }
 
     .footer-brand {
-      max-width: 370px;
+      max-width: 400px;
     }
 
     .footer-brand h2 {
-      font-size: 22px;
-      margin-bottom: 10px;
+      font-size: 23px;
+      margin-bottom: 12px;
     }
 
-    .footer-brand p,
-    .footer-links a {
+    .footer-brand p {
       color: #b7c0d0;
       font-size: 14px;
       line-height: 1.8;
     }
 
     .footer-links h3 {
-      font-size: 15px;
-      margin-bottom: 12px;
+      font-size: 16px;
+      margin-bottom: 13px;
     }
 
     .footer-links a {
       display: block;
-      margin-bottom: 7px;
+      color: #b7c0d0;
+      font-size: 14px;
+      margin-bottom: 9px;
     }
 
     .footer-links a:hover {
@@ -310,30 +406,45 @@
 
     .copyright {
       max-width: 1180px;
-      margin: 30px auto 0;
-      padding-top: 18px;
+      margin: 35px auto 0;
+      padding-top: 20px;
       border-top: 1px solid #354057;
-      text-align: center;
       color: #aeb8c9;
+      text-align: center;
       font-size: 13px;
     }
 
-    @media(max-width:850px) {
-      .article-grid {
+    /* Tablet */
+    @media (max-width: 850px) {
+      .tools-grid,
+      .benefits-grid,
+      .steps-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero {
+        padding-top: 75px;
+        padding-bottom: 70px;
       }
     }
 
-    @media(max-width:600px) {
+    /* Mobile */
+    @media (max-width: 600px) {
       .navbar {
+        padding: 15px 18px;
         flex-direction: column;
-        padding: 14px 16px;
-        gap: 10px;
+        gap: 12px;
+      }
+
+      .brand-logo img {
+        width: 145px;
+        height: 50px;
       }
 
       .nav-links {
+        gap: 19px;
+        flex-wrap: wrap;
         justify-content: center;
-        gap: 17px;
       }
 
       .nav-links a {
@@ -341,28 +452,35 @@
       }
 
       .hero {
-        padding: 58px 18px;
+        padding: 65px 18px;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
       }
 
       .hero p {
-        font-size: 15px;
+        font-size: 16px;
       }
 
       .container {
-        padding: 0 18px;
+        padding-left: 18px;
+        padding-right: 18px;
       }
 
-      main {
-        padding: 48px 0 60px;
+      .section {
+        padding-top: 60px;
+        padding-bottom: 60px;
       }
 
-      .article-grid {
+      .tools-grid,
+      .benefits-grid,
+      .steps-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
       }
 
-      .article-visual {
-        height: 170px;
+      .tool-card {
+        padding: 25px;
       }
 
       .footer-content {
@@ -374,262 +492,422 @@
 
 <body>
 
+  <!-- Website navigation -->
   <header>
     <nav class="navbar">
-      <a href="index.html" class="logo">CV <span>Tools</span></a>
+
+      <!-- Only one image logo -->
+      <a href="/" class="brand-logo">
+        <img
+          src="/cv-tools-logo.png"
+          alt="CV Tools - Free Online Tools"
+          width="180"
+          height="60"
+        >
+      </a>
 
       <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="cv-maker.html">CV Maker</a>
-        <a href="pdf-scanner.html">PDF Scanner</a>
-        <a href="pdf-tools.html">PDF Tools</a>
-        <a href="blog.html" class="active">Blog</a>
+        <a href="/">Home</a>
+        <a href="#tools">Our Tools</a>
+        <a href="portfolio-maker.html">Portfolio Maker</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQs</a>
+        <a href="blog.html">Blog</a>
       </div>
+
     </nav>
   </header>
 
+  <!-- Main introduction -->
   <section class="hero">
-    <span class="eyebrow">Learn. Create. Grow.</span>
+    <div class="hero-label">Free Online Productivity & Creative Tools</div>
 
-    <h1>Professional CV, Resume and Career Guides</h1>
+    <h1>Free Online Tools for Documents, Design and Productivity</h1>
 
     <p>
-      Explore practical CV writing guides, ATS-friendly resume tips,
-      professional graduate CV formats, job application advice
-      and helpful PDF tutorials to improve your professional journey.
+      Create professional CVs and portfolios, design logos and brand identities,
+      generate QR codes, edit images, scan documents and manage PDF files.
+      Use practical online tools directly from your browser.
     </p>
+
+    <a href="#tools" class="hero-button">Explore All Free Tools</a>
   </section>
 
-  <main class="container">
+  <main>
 
-    <div class="intro">
-      <h2>Helpful Guides for Your Career and Documents</h2>
+    <!-- Available tools -->
+    <section class="section container" id="tools">
 
-      <p>
-        Discover detailed articles, practical examples and step-by-step
-        instructions to create professional CVs, prepare job applications,
-        understand resume formats and manage digital documents.
-      </p>
-    </div>
+      <div class="section-heading">
+        <h2>Explore Our Free Online Tools</h2>
+        <p>
+          Discover useful tools for creating professional documents,
+          designing visual content and managing everyday digital tasks.
+        </p>
+      </div>
 
-    <div class="category-list" aria-label="Guide topics">
-      <span>CV &amp; Resume</span>
-      <span>ATS Resume Guides</span>
-      <span>Fresh Graduate Tips</span>
-      <span>PDF Guides</span>
-      <span>Job Applications</span>
-    </div>
+      <div class="tools-grid">
 
-    <section class="article-grid" aria-label="All articles">
-
-      <!-- Article 1 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="Professional CV illustration">📄</div>
-
-        <div class="article-content">
-          <div class="article-category">CV &amp; Resume</div>
-          <div class="article-meta">Practical career guide · 8–10 min read</div>
-
-          <h2>How to Create a Professional CV Online for Free</h2>
-
+        <!-- CV Maker -->
+        <article class="tool-card">
+          <div class="tool-icon">📄</div>
+          <h3>Free CV Maker</h3>
           <p>
-            Learn what to include in a CV, how to organize your experience
-            and skills, choose a readable layout and prepare your document
-            for job applications.
+            Create a professional CV with customizable layouts.
+            Add personal information, work experience, education,
+            skills and professional links, then download your CV as a PDF.
           </p>
+          <a href="cv-maker.html" class="tool-button">Open CV Maker</a>
+        </article>
 
-          <a class="read-link" href="how-to-create-a-professional-cv.html">Read the complete guide →</a>
-        </div>
-      </article>
-
-      <!-- Article 2 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="PDF document illustration">📑</div>
-
-        <div class="article-content">
-          <div class="article-category">PDF Guides</div>
-          <div class="article-meta">PDF tutorial · 6–8 min read</div>
-
-          <h2>How to Merge PDF Files Online for Free</h2>
-
+        <!-- Portfolio Maker -->
+        <article class="tool-card">
+          <div class="tool-icon">💼</div>
+          <h3>Portfolio Maker</h3>
           <p>
-            Learn how to combine multiple PDF documents into one organized
-            file, arrange document order and check your final PDF.
+            Build a professional personal portfolio with creative designs.
+            Showcase your profile, projects, services, skills and social links.
+            Export your portfolio as a website or PDF.
           </p>
+          <a href="portfolio-maker.html" class="tool-button">Create Portfolio</a>
+        </article>
 
-          <a class="read-link" href="merge-pdf-files-online.html">Read the complete guide →</a>
-        </div>
-      </article>
-
-      <!-- Article 3 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="PDF pages illustration">📚</div>
-
-        <div class="article-content">
-          <div class="article-category">PDF Guides</div>
-          <div class="article-meta">PDF tutorial · 6–8 min read</div>
-
-          <h2>How to Split PDF Files into Separate Pages</h2>
-
+        <!-- PDF Scanner -->
+        <article class="tool-card">
+          <div class="tool-icon">📷</div>
+          <h3>PDF Scanner</h3>
           <p>
-            Discover how to separate PDF pages, extract selected sections
-            and organize large PDF documents into smaller files.
+            Convert photos and scanned documents into PDF files.
+            Capture pages with your camera, adjust images, crop documents
+            and organize scanned pages.
           </p>
+          <a href="pdf-scanner.html" class="tool-button">Open PDF Scanner</a>
+        </article>
 
-          <a class="read-link" href="split-pdf-files.html">Read the complete guide →</a>
-        </div>
-      </article>
-
-      <!-- Article 4 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="Document scanning illustration">📷</div>
-
-        <div class="article-content">
-          <div class="article-category">Document Scanning</div>
-          <div class="article-meta">Scanning tutorial · 7–9 min read</div>
-
-          <h2>How to Scan Documents to PDF with Your Phone</h2>
-
+        <!-- PDF Tools -->
+        <article class="tool-card">
+          <div class="tool-icon">🗂️</div>
+          <h3>PDF Tools</h3>
           <p>
-            Learn how to capture paper documents with your smartphone,
-            crop pages, improve readability and save scans as PDF files.
+            Manage PDF documents with useful utilities.
+            Organize files, merge documents, split PDFs, extract pages
+            and perform other PDF tasks.
           </p>
+          <a href="pdf-tools.html" class="tool-button">Open PDF Tools</a>
+        </article>
 
-          <a class="read-link" href="scan-documents-to-pdf-with-phone.html">Read the complete guide →</a>
-        </div>
-      </article>
-
-      <!-- Article 5 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="Resume writing illustration">📝</div>
-
-        <div class="article-content">
-          <div class="article-category">CV &amp; Resume</div>
-          <div class="article-meta">Career guide · 7–9 min read</div>
-
-          <h2>How to Write a Resume for Freshers with No Experience</h2>
-
+        <!-- Image Studio -->
+        <article class="tool-card">
+          <div class="tool-icon">🖼️</div>
+          <h3>Image Studio</h3>
           <p>
-            Build a strong fresher resume using your education, skills,
-            academic projects and achievements, even without formal work experience.
+            Edit and optimize images with browser-based tools.
+            Resize pictures, change image formats, adjust quality
+            and process multiple images for your projects.
           </p>
+          <a href="image-studio.html" class="tool-button">Open Image Studio</a>
+        </article>
 
-          <a class="read-link" href="resume-for-freshers-no-experience.html">Read the complete guide →</a>
-        </div>
-      </article>
-
-      <!-- NEW ARTICLE 6 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="Fresh graduate professional CV illustration">🎓</div>
-
-        <div class="article-content">
-          <div class="article-category">Fresh Graduate CV</div>
-          <div class="article-meta">Graduate career guide · 8–10 min read</div>
-
-          <h2>Professional CV Format for Fresh Graduates</h2>
-
+        <!-- QR Code Studio -->
+        <article class="tool-card">
+          <div class="tool-icon">▦</div>
+          <h3>QR Code Studio</h3>
           <p>
-            Discover the best professional CV format for fresh graduates.
-            Learn how to organize education, internships, academic projects,
-            technical skills and certifications to prepare a job-ready CV.
+            Generate customized QR codes for websites, text, Wi-Fi,
+            WhatsApp, email, phone numbers and contact information.
+            Customize colours and download your QR code.
           </p>
+          <a href="qr-code-studio.html" class="tool-button">Generate QR Code</a>
+        </article>
 
-          <a class="read-link" href="Professional%20cv%20format%20for%20fresh%20graduates.html">
-            Read the complete guide →
-          </a>
-        </div>
-      </article>
-
-      <!-- NEW ARTICLE 7 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="CV writing and job application illustration">✍️</div>
-
-        <div class="article-content">
-          <div class="article-category">CV Writing Guide</div>
-          <div class="article-meta">Beginner career guide · 8–10 min read</div>
-
-          <h2>How to Write a CV With No Experience</h2>
-
+        <!-- Brand Identity Studio -->
+        <article class="tool-card">
+          <div class="tool-icon">🎨</div>
+          <h3>Brand Identity Studio</h3>
           <p>
-            Learn how to write a professional CV without previous work
-            experience. Discover how to highlight education, personal skills,
-            academic projects, achievements and qualifications.
+            Create colour palettes, explore colour combinations,
+            check colour contrast, build gradients and prepare
+            a consistent visual identity for your brand.
           </p>
+          <a href="brand-studio.html" class="tool-button">Open Brand Studio</a>
+        </article>
 
-          <a class="read-link" href="how%20to%20write%20a%20cv.html">
-            Read the complete guide →
-          </a>
-        </div>
-      </article>
-
-      <!-- NEW ARTICLE 8 -->
-      <article class="article-card">
-        <div class="article-visual" role="img" aria-label="ATS resume and digital recruitment illustration">💼</div>
-
-        <div class="article-content">
-          <div class="article-category">ATS Resume Guide</div>
-          <div class="article-meta">Resume optimization guide · 8–10 min read</div>
-
-          <h2>ATS-Friendly Resume: Complete Guide</h2>
-
+        <!-- Logo Studio Pro -->
+        <article class="tool-card">
+          <div class="tool-icon">✏️</div>
+          <h3>Logo Studio Pro</h3>
           <p>
-            Understand applicant tracking systems and learn how to create
-            an ATS-friendly resume with clear formatting, relevant job
-            keywords, professional headings and readable content.
+            Design and customize logos using text, shapes, symbols,
+            colours and uploaded graphics. Export your logo in
+            PNG and SVG formats and create brand assets.
           </p>
+          <a href="logo-maker.html" class="tool-button">Create a Logo</a>
+        </article>
 
-          <a class="read-link" href="ATS%20friendly%20resume%20guide">
-            Read the complete guide →
-          </a>
+        <!-- Merge PDF -->
+        <article class="tool-card">
+          <div class="tool-icon">📑</div>
+          <h3>Merge PDF Files</h3>
+          <p>
+            Combine multiple PDF documents into one organized file.
+            Add your PDF files, arrange their order and create
+            a single merged document.
+          </p>
+          <a href="merge-pdf-files-online.html" class="tool-button">Merge PDF Files</a>
+        </article>
+
+        <!-- Split PDF -->
+        <article class="tool-card">
+          <div class="tool-icon">✂️</div>
+          <h3>Split PDF Files</h3>
+          <p>
+            Separate a PDF into smaller documents or extract
+            selected pages. Choose the pages you need and
+            create individual PDF files.
+          </p>
+          <a href="split-pdf-files.html" class="tool-button">Split PDF Files</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits-section">
+      <div class="section container">
+
+        <div class="section-heading">
+          <h2>Why Use CV Tools?</h2>
+          <p>
+            Practical online utilities designed to make document creation,
+            image editing and everyday digital tasks easier.
+          </p>
         </div>
-      </article>
 
+        <div class="benefits-grid">
+
+          <div class="benefit">
+            <div class="benefit-icon">⚡</div>
+            <h3>Easy to Use</h3>
+            <p>
+              Clear interfaces and straightforward controls help you
+              complete common tasks without complicated software.
+            </p>
+          </div>
+
+          <div class="benefit">
+            <div class="benefit-icon">🌐</div>
+            <h3>Works Online</h3>
+            <p>
+              Access the tools through a modern web browser on
+              your computer, tablet or mobile device.
+            </p>
+          </div>
+
+          <div class="benefit">
+            <div class="benefit-icon">🔒</div>
+            <h3>Browser-Based Processing</h3>
+            <p>
+              Many tools process files directly in your browser.
+              Always check the instructions of an individual tool
+              to understand how its processing works.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section container" id="how-it-works">
+
+      <div class="section-heading">
+        <h2>How It Works</h2>
+        <p>
+          Start using our online tools in just a few simple steps.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Choose a Tool</h3>
+          <p>
+            Select the tool you need, such as CV Maker, Image Studio,
+            QR Code Studio, Logo Studio or PDF Tools.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Add Your Content</h3>
+          <p>
+            Enter your information, upload images or documents,
+            choose your design and customize the available settings.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Create and Export</h3>
+          <p>
+            Complete your work and export your CV, portfolio,
+            image, logo, QR code or PDF using the available options.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Frequently asked questions -->
+    <section class="faq-section" id="faq">
+      <div class="section container">
+
+        <div class="section-heading">
+          <h2>Frequently Asked Questions</h2>
+          <p>
+            Find answers to common questions about our free online tools.
+          </p>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item">
+            <h3>Are the tools free to use?</h3>
+            <p>
+              The tools on this website are currently provided free of charge.
+              Some features may depend on browser compatibility or
+              third-party libraries used by an individual tool.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I create a professional CV online?</h3>
+            <p>
+              Yes. Use our CV Maker to add your personal information,
+              work experience, education and skills. Choose a layout
+              and download your CV as a PDF.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I build a personal portfolio?</h3>
+            <p>
+              Yes. Our Portfolio Maker helps you showcase your profile,
+              projects, services, skills and professional links.
+              You can export your portfolio in the available formats.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>What can I do with Image Studio?</h3>
+            <p>
+              Image Studio provides image resizing, format conversion,
+              quality adjustment and batch image processing features.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I generate QR codes for different purposes?</h3>
+            <p>
+              Yes. QR Code Studio supports different content types,
+              including website links, text, Wi-Fi details,
+              WhatsApp, email, phone numbers and contact information.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I create a logo for my business?</h3>
+            <p>
+              Yes. Logo Studio Pro lets you customize logo designs
+              with text, shapes, symbols, colours and uploaded graphics.
+              You can export your finished logo in supported formats.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>What is Brand Identity Studio used for?</h3>
+            <p>
+              Brand Identity Studio helps you explore colour palettes,
+              gradients, contrast and font combinations for a consistent
+              visual identity.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I combine multiple PDF files?</h3>
+            <p>
+              Yes. Use Merge PDF Files to combine multiple documents
+              into one PDF. You can also use Split PDF Files
+              to extract or separate selected pages.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Can I scan photos and save them as PDF?</h3>
+            <p>
+              Yes. PDF Scanner lets you upload images or capture
+              documents with a compatible camera and create PDF files.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>Do I need to install software?</h3>
+            <p>
+              No desktop installation is required for the browser-based
+              tools. Open the relevant tool page using a supported
+              web browser.
+            </p>
+          </div>
+
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <section class="help-section">
-    <h2>Ready to Create Your Professional CV?</h2>
-
-    <p>
-      Use our free online CV Maker to organize your details,
-      choose a professional layout and prepare a PDF copy of your resume.
-    </p>
-
-    <a class="help-button" href="cv-maker.html">Open Free CV Maker</a>
-  </section>
-
+  <!-- Website footer -->
   <footer>
+
     <div class="footer-content">
 
       <div class="footer-brand">
         <h2>CV Tools</h2>
-
         <p>
-          Free online tools and practical guides for creating professional
-          CVs, improving resumes, preparing job applications,
-          scanning documents and managing PDF files.
+          Free online tools to create professional CVs and portfolios,
+          design logos, generate QR codes, edit images and manage
+          PDF documents with ease.
         </p>
       </div>
 
       <div class="footer-links">
-        <h3>Quick Links</h3>
-        <a href="index.html">Home</a>
+        <h3>Documents</h3>
         <a href="cv-maker.html">CV Maker</a>
+        <a href="portfolio-maker.html">Portfolio Maker</a>
         <a href="pdf-scanner.html">PDF Scanner</a>
         <a href="pdf-tools.html">PDF Tools</a>
+        <a href="merge-pdf-files-online.html">Merge PDF</a>
+        <a href="split-pdf-files.html">Split PDF</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Design Tools</h3>
+        <a href="image-studio.html">Image Studio</a>
+        <a href="qr-code-studio.html">QR Code Studio</a>
+        <a href="brand-studio.html">Brand Identity Studio</a>
+        <a href="logo-maker.html">Logo Studio Pro</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#tools">All Tools</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#faq">FAQs</a>
         <a href="blog.html">Blog</a>
       </div>
 
       <div class="footer-links">
-        <h3>Career Guides</h3>
-        <a href="Professional%20cv%20format%20for%20fresh%20graduates.html">Graduate CV Format</a>
-        <a href="how%20to%20write%20a%20cv.html">CV Writing Guide</a>
-        <a href="ATS%20friendly%20resume%20guide">ATS Resume Guide</a>
-      </div>
-
-      <div class="footer-links">
-        <h3>Information</h3>
+        <h3>Legal & Information</h3>
         <a href="about.html">About Us</a>
         <a href="contact.html">Contact Us</a>
         <a href="privacy-policy.html">Privacy Policy</a>
@@ -641,6 +919,7 @@
     <div class="copyright">
       © 2026 CV Tools. All rights reserved.
     </div>
+
   </footer>
 
 </body>
